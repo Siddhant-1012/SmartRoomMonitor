@@ -129,6 +129,14 @@ Each record contains:
 
 ---
 
+# Images
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-31 at 4 11 54 PM" src="https://github.com/user-attachments/assets/edcfef7e-1e5a-405f-ba46-53ab32fe192c" />
+![Uploading WhatsApp Image 2026-12-31 at 4.12.50 PM.jpeg…]()
+<img width="433" height="561" alt="Log" src="https://github.com/user-attachments/assets/86271270-5832-484a-a720-c48c78304fdf" />
+<img width="1323" height="720" alt="Dashboard" src="https://github.com/user-attachments/assets/cbad2288-dc39-4fb2-9f5f-7703eb383d5c" />
+<img width="1311" height="700" alt="Dashboard(Warning)" src="https://github.com/user-attachments/assets/b4b0a72c-987a-4b61-b8f7-abc312924160" />
+
+
 # 🔒 Room Status Logic
 
 | Status | Condition |
